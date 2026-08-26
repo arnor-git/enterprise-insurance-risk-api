@@ -30,4 +30,4 @@ jobs:
 
     - name: Build Docker Image
       run: |
-        docker build -t gjensidige-risk-api:latest .
+        docker build -t risk-api:latest .

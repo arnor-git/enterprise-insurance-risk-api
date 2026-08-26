@@ -5,7 +5,7 @@ import sklearn.ensemble
 from src.train import run_training
 
 app = FastAPI(
-    title="Gjensidige Risk Assessment API",
+    title="Risk Assessment API",
     description="Production-grade AI microservice for real-time risk scoring.",
     version="1.0.0"
 )

@@ -12,7 +12,7 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "rg" {
-  name     = "rg-gjensidige-mlops-prod"
+  name     = "rg-mlops-prod"
   location = "norwayeast"
 }
 
