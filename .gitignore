@@ -1,0 +1,17 @@
+# Local virtual environment (yellow folder in PyCharm)
+.venv/
+venv/
+
+# MLflow tracking artifacts & local SQLite database
+mlruns/
+mlflow.db
+
+# Python bytecode & pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE files
+.idea/
+.vscode/
+.DS_Store
